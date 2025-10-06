@@ -1,0 +1,110 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px rgba(0,0,0,0.2);
+}
+
+/* Choices container */
+.choices {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.choice {
+  height: 120px;
+  width: 120px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.choice:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+/* Choice images */
+.choice img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Scoreboard section */
+.score-board {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 20px;
+}
+
+.score {
+  text-align: center;
+}
+
+.score p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* Message container */
+.msg-container {
+  margin-top: 20px;
+}
+
+#msg {
+  background-color: #fff;
+  color: #0072ff;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: inline-block;
+}
+
+/* Add subtle animation on result */
+.win {
+  animation: winFlash 0.5s ease-in-out alternate 2;
+}
+.lose {
+  animation: loseFlash 0.5s ease-in-out alternate 2;
+}
+
+@keyframes winFlash {
+  from { background-color: #fff; color: #0072ff; }
+  to { background-color: #00ff88; color: #000; }
+}
+@keyframes loseFlash {
+  from { background-color: #fff; color: #0072ff; }
+  to { background-color: #ff5252; color: #fff; }
+}
